@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Harry's Kitchen — Where every bite feels right. Fine dining in Tesobar, Lira City, Uganda. Experience exquisite flavours crafted with passion." />
+  <meta name="author" content="Harry's Kitchen, Tesobar, Lira City, Uganda" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Harry's Kitchen — Where Every Bite Feels Right" />
+  <meta property="og:description" content="Exquisite dining in the heart of Tesobar, Lira City, Uganda. Join us for breakfast, lunch, supper, and dinner." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Harry's Kitchen — Where Every Bite Feels Right" />
+  <meta name="twitter:description" content="Exquisite dining in Tesobar, Lira City, Uganda." />
+  <title>Harry's Kitchen — Where Every Bite Feels Right</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600;1,700&family=Raleway:wght@300;400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="./styles/normalize.css" />
+  <link rel="stylesheet" href="./styles/small.css" />
+  <link rel="stylesheet" href="./styles/larger.css" />
+
+  <!-- JS (deferred) -->
+  <script src="./scripts/navigation.js" defer></script>
+  <script src="./scripts/date.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ── HEADER ───────────────────────────────────────── -->
+  <header class="site-header" role="banner">
+    <nav class="nav-container" aria-label="Primary navigation">
+      <div class="nav-brand">
+        <a href="./index.html" aria-label="Harry's Kitchen — Home">Harry's Kitchen</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links" role="list">
+        <li class="main-link"><a href="./index.html">Home</a></li>
+        <li class="main-link"><a href="./about.html">About Us</a></li>
+        <li class="main-link"><a href="./contact.html">Contact</a></li>
+        <li class="nav-divider" role="separator" aria-hidden="true"></li>
+        <li class="minor-link"><a href="./breakfast.html">Breakfast</a></li>
+        <li class="minor-link"><a href="./lunch.html">Lunch</a></li>
+        <li class="minor-link"><a href="./supper.html">Supper</a></li>
+        <li class="minor-link"><a href="./dinner.html">Dinner</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ── MAIN ─────────────────────────────────────────── -->
+  <main id="main-content">
+
+    <!-- Hero -->
+    <section class="hero" aria-label="Hero">
+      <img
+        class="hero-img"
+        src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1600&q=80"
+        alt="Elegantly plated dish at Harry's Kitchen"
+        loading="eager"
+      />
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content container">
+        <span class="hero-eyebrow">Tesobar · Lira City · Uganda</span>
+        <h1>
+          Harry's Kitchen
+          <span>Est. 2010</span>
+        </h1>
+        <p class="hero-slogan">"Where every bite feels right."</p>
+        <div class="hero-cta-group">
+          <a href="./dinner.html" class="btn btn-primary">View Menu</a>
+          <a href="./contact.html" class="btn btn-outline">Make a Reservation</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="section-dark" aria-label="Our achievements">
+      <div class="container">
+        <div class="stats-bar">
+          <div class="stat-item">
+            <span class="stat-number">12+</span>
+            <span class="stat-label">Years of Excellence</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">85+</span>
+            <span class="stat-label">Signature Dishes</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">5K+</span>
+            <span class="stat-label">Happy Guests</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">8</span>
+            <span class="stat-label">Expert Chefs</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Dishes -->
+    <section class="section" aria-labelledby="featured-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Chef's Selection</span>
+          <h2 id="featured-heading">Featured Dishes</h2>
+          <div class="divider" aria-hidden="true"><span class="divider-icon">✦</span></div>
+          <p>Every dish is crafted from the freshest local ingredients, prepared with love and artistry in our open kitchen.</p>
+        </div>
+
+        <div class="cards-grid" role="list">
+
+          <article class="food-card" role="listitem">
+            <div class="food-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1529042410759-befb1204b468?w=600&q=80" alt="Slow-roasted lamb ribs with herb crust" loading="lazy" />
+              <span class="food-card-badge">Chef's Pick</span>
+              <span class="food-card-price">UGX 35,000</span>
+            </div>
+            <div class="food-card-body">
+              <h3>Herb-Crusted Lamb Ribs</h3>
+              <p>Slow-roasted for six hours with rosemary, garlic, and a pomegranate glaze. A melt-in-mouth masterpiece.</p>
+              <div class="food-card-meta">
+                <span>🕐 Prep: 25 min</span>
+                <span>🔥 Calories: 620</span>
+                <span>⭐ 4.9</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card" role="listitem">
+            <div class="food-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=600&q=80" alt="Pan-seared salmon with lemon butter sauce" loading="lazy" />
+              <span class="food-card-badge">Popular</span>
+              <span class="food-card-price">UGX 28,000</span>
+            </div>
+            <div class="food-card-body">
+              <h3>Pan-Seared Lake Salmon</h3>
+              <p>Fresh Lake Victoria salmon seared golden, served with lemon-caper butter, asparagus, and wild rice.</p>
+              <div class="food-card-meta">
+                <span>🕐 Prep: 18 min</span>
+                <span>🔥 Calories: 480</span>
+                <span>⭐ 4.8</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card" role="listitem">
+            <div class="food-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=600&q=80" alt="Creamy truffle pasta" loading="lazy" />
+              <span class="food-card-badge">Vegetarian</span>
+              <span class="food-card-price">UGX 22,000</span>
+            </div>
+            <div class="food-card-body">
+              <h3>Black Truffle Tagliatelle</h3>
+              <p>Handmade pasta tossed in a silky truffle cream sauce with parmesan snow and microgreens.</p>
+              <div class="food-card-meta">
+                <span>🕐 Prep: 20 min</span>
+                <span>🔥 Calories: 540</span>
+                <span>⭐ 4.7</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+        <div class="text-center" style="margin-top: 2.5rem;">
+          <a href="./dinner.html" class="btn btn-accent">Explore Full Menu</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Teaser -->
+    <section class="section section-alt" aria-labelledby="about-teaser-heading">
+      <div class="container">
+        <div class="about-split">
+          <div class="about-img-wrap">
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80" alt="Harry's Kitchen elegant dining interior" loading="lazy" />
+          </div>
+          <div class="about-text">
+            <span class="section-tag">Our Story</span>
+            <h2 id="about-teaser-heading">A Kitchen Born from Passion</h2>
+            <p class="lead">Founded in the heart of Tesobar, Lira City, Harry's Kitchen has been a cornerstone of Ugandan culinary excellence for over a decade.</p>
+            <p>We believe that great food is more than sustenance — it is community, memory, and joy. Our chefs blend traditional East African flavours with contemporary technique to create dishes that honour both heritage and innovation.</p>
+            <p>Every meal is a story. Come be part of ours.</p>
+            <a href="./about.html" class="btn btn-primary">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Meal Times Grid -->
+    <section class="section" aria-labelledby="mealtimes-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Dining Times</span>
+          <h2 id="mealtimes-heading">Every Hour, Extraordinary</h2>
+          <div class="divider" aria-hidden="true"><span class="divider-icon">✦</span></div>
+          <p>From the first light of morning to the warm glow of evening, our kitchen is alive with flavour.</p>
+        </div>
+
+        <div class="photo-grid" role="list">
+          <div class="photo-grid-item" role="listitem">
+            <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=600&q=80" alt="Fluffy pancakes drizzled with honey — breakfast at Harry's Kitchen" loading="lazy" />
+          </div>
+          <div class="photo-grid-item" role="listitem">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&q=80" alt="Fresh garden salad — lunch at Harry's Kitchen" loading="lazy" />
+          </div>
+          <div class="photo-grid-item" role="listitem">
+            <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=600&q=80" alt="Warm pumpkin soup — supper at Harry's Kitchen" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="cards-grid" style="margin-top: 2rem;" role="list">
+          <a href="./breakfast.html" class="food-card" style="text-decoration:none;" role="listitem">
+            <div class="food-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=600&q=80" alt="Breakfast at Harry's Kitchen" loading="lazy" />
+              <span class="food-card-badge">6 AM – 11 AM</span>
+            </div>
+            <div class="food-card-body">
+              <h3>Breakfast</h3>
+              <p>Start your day right with our golden morning spread — freshly baked breads, egg dishes, fruits, and artisan coffee.</p>
+            </div>
+          </a>
+
+          <a href="./lunch.html" class="food-card" style="text-decoration:none;" role="listitem">
+            <div class="food-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=600&q=80" alt="Lunch at Harry's Kitchen" loading="lazy" />
+              <span class="food-card-badge">12 PM – 4 PM</span>
+            </div>
+            <div class="food-card-body">
+              <h3>Lunch</h3>
+              <p>Midday mastery — hearty mains, refreshing salads, and our famous slow-cooked stews to fuel your afternoon.</p>
+            </div>
+          </a>
+
+          <a href="./supper.html" class="food-card" style="text-decoration:none;" role="listitem">
+            <div class="food-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=600&q=80" alt="Supper at Harry's Kitchen" loading="lazy" />
+              <span class="food-card-badge">5 PM – 8 PM</span>
+            </div>
+            <div class="food-card-body">
+              <h3>Supper</h3>
+              <p>Light, satisfying evening meals — soups, sharing platters, and artisan wraps crafted for relaxed twilight dining.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section section-dark" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag" style="color: var(--color-accent);">Guest Reviews</span>
+          <h2 id="testimonials-heading" style="color: var(--color-white);">What Our Guests Say</h2>
+          <div class="divider" aria-hidden="true"><span class="divider-icon">✦</span></div>
+        </div>
+        <div class="testimonials-grid" role="list">
+
+          <article class="testimonial-card" role="listitem">
+            <div class="stars" aria-label="5 stars">★★★★★</div>
+            <p class="testimonial-text">"An absolutely extraordinary experience. The lamb ribs were the finest I've ever tasted — melt-in-your-mouth perfection. Harry's Kitchen sets the gold standard in Lira City."</p>
+            <div class="testimonial-author">
+              <img class="testimonial-avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="Portrait of James Okello" loading="lazy" />
+              <div class="testimonial-info">
+                <strong>James Okello</strong>
+                <span>Lira City, Uganda</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card" role="listitem">
+            <div class="stars" aria-label="5 stars">★★★★★</div>
+            <p class="testimonial-text">"We celebrated our anniversary here and it was magical. The ambiance, the service, and the food — every element was flawlessly executed. We will always return."</p>
+            <div class="testimonial-author">
+              <img class="testimonial-avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="Portrait of Grace Atim" loading="lazy" />
+              <div class="testimonial-info">
+                <strong>Grace Atim</strong>
+                <span>Kampala, Uganda</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card" role="listitem">
+            <div class="stars" aria-label="5 stars">★★★★★</div>
+            <p class="testimonial-text">"The truffle pasta is worth the trip from Kampala alone. Warm, attentive staff and an atmosphere that feels both upscale and welcoming. Truly one of Uganda's finest."</p>
+            <div class="testimonial-author">
+              <img class="testimonial-avatar" src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80" alt="Portrait of Daniel Ocen" loading="lazy" />
+              <div class="testimonial-info">
+                <strong>Daniel Ocen</strong>
+                <span>Kampala, Uganda</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="highlight-banner" aria-label="Reservation call to action">
+      <div class="container">
+        <h2>Reserve Your Table Today</h2>
+        <p>Join us for an unforgettable dining experience. Whether it's a romantic evening, a family celebration, or a business lunch — Harry's Kitchen is your destination.</p>
+        <a href="./contact.html" class="btn btn-outline">Book a Table</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── FOOTER ────────────────────────────────────────── -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <h2>Harry's Kitchen</h2>
+          <p><em>"Where every bite feels right."</em><br />Tesobar, Lira City, Uganda, Africa.</p>
+          <br />
+          <div class="social-links" aria-label="Social media links">
+            <a href="https://instagram.com" class="social-link instagram" aria-label="Follow us on Instagram" rel="noopener noreferrer" target="_blank">📸</a>
+            <a href="https://wa.me/256700000000" class="social-link whatsapp" aria-label="Message us on WhatsApp" rel="noopener noreferrer" target="_blank">💬</a>
+            <a href="https://facebook.com" class="social-link facebook" aria-label="Like us on Facebook" rel="noopener noreferrer" target="_blank">📘</a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links" role="list">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About Us</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+            <li><a href="./breakfast.html">Breakfast</a></li>
+            <li><a href="./lunch.html">Lunch</a></li>
+            <li><a href="./supper.html">Supper</a></li>
+            <li><a href="./dinner.html">Dinner</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h3 class="footer-heading">Contact</h3>
+          <p>📍 Tesobar, Lira City, Uganda</p>
+          <p>📞 +256 700 000 000</p>
+          <p>✉️ hello@harryskitchen.ug</p>
+          <p>⏰ Mon–Sun: 6 AM – 11 PM</p>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="currentyear"></span> Harry's Kitchen &nbsp;·&nbsp; Harry Okello &nbsp;·&nbsp; Lira City, Uganda</p>
+        <p id="lastModified"></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll-to-top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">▲</button>
+
+</body>
+</html>

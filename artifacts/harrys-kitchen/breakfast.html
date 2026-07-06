@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Harry's Kitchen Breakfast Menu — Start your morning right with freshly baked breads, egg dishes, fruits, and artisan coffee. Tesobar, Lira City, Uganda." />
+  <meta name="author" content="Harry's Kitchen, Tesobar, Lira City, Uganda" />
+  <title>Breakfast Menu — Harry's Kitchen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600;1,700&family=Raleway:wght@300;400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles/normalize.css" />
+  <link rel="stylesheet" href="./styles/small.css" />
+  <link rel="stylesheet" href="./styles/larger.css" />
+  <script src="./scripts/navigation.js" defer></script>
+  <script src="./scripts/date.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <nav class="nav-container" aria-label="Primary navigation">
+      <div class="nav-brand">
+        <a href="./index.html" aria-label="Harry's Kitchen — Home">Harry's Kitchen</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links" role="list">
+        <li class="main-link"><a href="./index.html">Home</a></li>
+        <li class="main-link"><a href="./about.html">About Us</a></li>
+        <li class="main-link"><a href="./contact.html">Contact</a></li>
+        <li class="nav-divider" role="separator" aria-hidden="true"></li>
+        <li class="minor-link"><a href="./breakfast.html">Breakfast</a></li>
+        <li class="minor-link"><a href="./lunch.html">Lunch</a></li>
+        <li class="minor-link"><a href="./supper.html">Supper</a></li>
+        <li class="minor-link"><a href="./dinner.html">Dinner</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- Page Hero -->
+    <section class="page-hero" aria-label="Breakfast menu hero">
+      <img class="page-hero-img" src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=1400&q=80" alt="Golden morning breakfast spread" loading="eager" />
+      <div class="page-hero-overlay" aria-hidden="true"></div>
+      <div class="page-hero-content container">
+        <span class="menu-label" aria-label="Serving time">6:00 AM – 11:00 AM</span>
+        <h1><em>Breakfast</em> Menu</h1>
+        <p>Start your day with something extraordinary.</p>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="section" aria-labelledby="breakfast-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Morning Favourites</span>
+          <h2 id="breakfast-heading">The Golden Morning Spread</h2>
+          <div class="divider" aria-hidden="true"><span class="divider-icon">✦</span></div>
+          <p>Freshly prepared each morning from 6 AM. All eggs are sourced from free-range local farms. Breads baked in-house before dawn.</p>
+        </div>
+
+        <!-- Eggs & Mains -->
+        <div class="menu-category-head">
+          <h2>🍳 Eggs & Morning Mains</h2>
+        </div>
+        <div class="cards-grid" role="list">
+
+          <article class="food-card" role="listitem">
+            <div class="food-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=600&q=80" alt="Classic eggs Benedict with hollandaise sauce" loading="lazy" />
+              <span class="food-card-badge">Bestseller</span>
+              <span class="food-card-price">UGX 18,000</span>
+            </div>
+            <div class="food-card-body">
+              <h3>Eggs Benedict</h3>
+              <p>Poached eggs on toasted English muffin, topped with silky hollandaise and smoked paprika. Served with garden salad.</p>
+              <div class="food-card-meta">
+                <span>🕐 12 min</span>
+                <span>🔥 480 kcal</span>
+                <span>⭐ 4.9</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card" role="listitem">
+            <div class="food-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1510693206972-df098062cb71?w=600&q=80" alt="Fluffy pancakes with maple syrup" loading="lazy" />
+              <span class="food-card-badge">Sweet Pick</span>
+              <span class="food-card-price">UGX 15,000</span>
+            </div>
+            <div class="food-card-body">
+              <h3>Buttermilk Pancakes Stack</h3>
+              <p>Tall stack of cloud-light pancakes, drizzled with Uganda wildflower honey and topped with seasonal fresh fruit compote.</p>
+              <div class="food-card-meta">
+                <span>🕐 15 min</span>
+                <span>🔥 560 kcal</span>
+                <span>⭐ 4.8</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card" role="listitem">
+<div class="food-card-img-wrap">
+              <img src="https://realfood.tesco.com/media/images/1400X919-SMASHED-AVOCADO-ON-TOAST-BEST-023d08cc-576e-4b15-81f2-e5d30cd745a1-0-1400x919.jpg" alt="Smashed avocado toast" loading="lazy" />
+              <span class="food-card-badge">Healthy</span>
+              <span class="food-card-price">UGX 16,000</span>
+            </div>
+            <div class="food-card-body">
+              <h3>Smashed Avocado Toast</h3>
+              <p>Sourdough toast piled with smashed Ugandan avocado, poached egg, cherry tomatoes, feta crumbles and chilli flakes.</p>
+              <div class="food-card-meta">
+                <span>🕐 10 min</span>
+                <span>🔥 420 kcal</span>
+                <span>⭐ 4.7</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card" role="listitem">
+            <div class="food-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=600&q=80" alt="Full English breakfast with sausages, beans, and toast" loading="lazy" />
+              <span class="food-card-badge">Hearty</span>
+              <span class="food-card-price">UGX 22,000</span>
+            </div>
+            <div class="food-card-body">
+              <h3>The Harry's Full Breakfast</h3>
+              <p>Two eggs (your way), pork sausages, grilled tomato, baked beans, mushrooms, and two thick-cut toast slices. Legendary.</p>
+              <div class="food-card-meta">
+                <span>🕐 18 min</span>
+                <span>🔥 780 kcal</span>
+                <span>⭐ 4.9</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card" role="listitem">
+<div class="food-card-img-wrap">
+              <img src="https://www.caseyjade.com/wp-content/uploads/2014/07/garden-omelette1.jpg" alt="Garden vegetable omelette" loading="lazy" />
+              <span class="food-card-badge">Protein Rich</span>
+              <span class="food-card-price">UGX 14,000</span>
+            </div>
+            <div class="food-card-body">
+              <h3>Garden Vegetable Omelette</h3>
+              <p>Three-egg omelette stuffed with bell peppers, onion, spinach, mushrooms, and aged cheddar. Crisp on the outside, custardy inside.</p>
+              <div class="food-card-meta">
+                <span>🕐 12 min</span>
+                <span>🔥 380 kcal</span>
+                <span>⭐ 4.6</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card" role="listitem">
+            <div class="food-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1551782450-a2132b4ba21d?w=600&q=80" alt="Warm porridge with banana and nuts" loading="lazy" />
+              <span class="food-card-badge">Local Favourite</span>
+              <span class="food-card-price">UGX 10,000</span>
+            </div>
+            <div class="food-card-body">
+              <h3>Ugandan Millet Porridge</h3>
+              <p>Creamy finger millet porridge sweetened with natural honey, topped with sliced banana, roasted groundnuts, and coconut milk.</p>
+              <div class="food-card-meta">
+                <span>🕐 8 min</span>
+                <span>🔥 310 kcal</span>
+                <span>⭐ 4.8</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Drinks -->
+        <div class="menu-category-head" style="margin-top: 3rem;">
+          <h2>☕ Morning Drinks</h2>
+        </div>
+        <div class="cards-grid" role="list">
+
+          <article class="food-card" role="listitem">
+            <div class="food-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600&q=80" alt="Artisan pour-over coffee" loading="lazy" />
+              <span class="food-card-badge">Barista Pick</span>
+              <span class="food-card-price">UGX 8,000</span>
+            </div>
+            <div class="food-card-body">
+              <h3>Rwenzori Mountain Coffee</h3>
+              <p>Single-origin Arabica from the Rwenzori highlands, prepared as pour-over, espresso or cappuccino. Rich, bright, and aromatic.</p>
+            </div>
+          </article>
+
+          <article class="food-card" role="listitem">
+            <div class="food-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1570696516188-ade861b84a49?w=600&q=80" alt="Tropical fruit smoothie bowl" loading="lazy" />
+              <span class="food-card-badge">Tropical</span>
+              <span class="food-card-price">UGX 12,000</span>
+            </div>
+            <div class="food-card-body">
+              <h3>Tropical Mango Smoothie</h3>
+              <p>Blended fresh Ugandan mangoes, passion fruit, pineapple, and a squeeze of lime. Served chilled — liquid sunshine.</p>
+            </div>
+          </article>
+
+          <article class="food-card" role="listitem">
+<div class="food-card-img-wrap">
+              <img src="https://grislybuzz.com/wp-content/uploads/2023/04/ugandan-masala-chai-tea-768x512.jpg.webp" alt="Ugandan chai tea" loading="lazy" />
+              <span class="food-card-badge">Classic</span>
+              <span class="food-card-price">UGX 5,000</span>
+            </div>
+            <div class="food-card-body">
+              <h3>Ugandan Chai Tea</h3>
+              <p>Spiced black tea brewed with ginger, cardamom, and cinnamon, served with fresh whole milk or plant-based milk alternatives.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="highlight-banner" aria-label="Reserve breakfast">
+      <div class="container">
+        <h2>Reserve Your Morning Table</h2>
+        <p>Weekends are busy! Secure your breakfast spot in advance and wake up to a table waiting just for you.</p>
+        <a href="./contact.html" class="btn btn-outline">Book a Table</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h2>Harry's Kitchen</h2>
+          <p><em>"Where every bite feels right."</em><br />Tesobar, Lira City, Uganda, Africa.</p>
+          <br />
+          <div class="social-links" aria-label="Social media links">
+            <a href="https://instagram.com" class="social-link instagram" aria-label="Follow us on Instagram" rel="noopener noreferrer" target="_blank">📸</a>
+            <a href="https://wa.me/256700000000" class="social-link whatsapp" aria-label="Message us on WhatsApp" rel="noopener noreferrer" target="_blank">💬</a>
+            <a href="https://facebook.com" class="social-link facebook" aria-label="Like us on Facebook" rel="noopener noreferrer" target="_blank">📘</a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links" role="list">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About Us</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+            <li><a href="./breakfast.html">Breakfast</a></li>
+            <li><a href="./lunch.html">Lunch</a></li>
+            <li><a href="./supper.html">Supper</a></li>
+            <li><a href="./dinner.html">Dinner</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h3 class="footer-heading">Contact</h3>
+          <p>📍 Tesobar, Lira City, Uganda</p>
+          <p>📞 +256 700 000 000</p>
+          <p>✉️ hello@harryskitchen.ug</p>
+          <p>⏰ Mon–Sun: 6 AM – 11 PM</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="currentyear"></span> Harry's Kitchen &nbsp;·&nbsp; Harry Okello &nbsp;·&nbsp; Lira City, Uganda</p>
+        <p id="lastModified"></p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">▲</button>
+</body>
+</html>

@@ -1,0 +1,297 @@
+/* ============================================================
+   larger.css — Harry's Kitchen | Responsive styles (768px+)
+   Contains media queries for tablet and desktop layouts.
+   ============================================================ */
+
+/* ── Tablet (768px+) ─────────────────────────────────────── */
+@media (min-width: 768px) {
+
+  /* Container */
+  .container {
+    max-width: 1200px;
+    padding-left: var(--space-xl);
+    padding-right: var(--space-xl);
+  }
+
+  /* Nav — horizontal layout */
+  .hamburger {
+    display: none;
+  }
+
+  .nav-links {
+    display: flex !important;
+    position: static;
+    flex-direction: row;
+    align-items: center;
+    background: none;
+    border: none;
+    padding: 0;
+    gap: var(--space-xs);
+  }
+
+  .nav-links li {
+    width: auto;
+  }
+
+  /* Main links — elegant underline style */
+  .nav-links .main-link a {
+    font-size: var(--fs-xs);
+    padding: 8px 14px;
+    position: relative;
+    color: rgba(255,255,255,0.9);
+    letter-spacing: 0.18em;
+  }
+
+  .nav-links .main-link a::before {
+    display: none;
+  }
+
+  .nav-links .main-link a::after {
+    content: '';
+    position: absolute;
+    bottom: 2px;
+    left: 14px;
+    right: 14px;
+    height: 2px;
+    background: var(--color-accent);
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+    transform-origin: center;
+  }
+
+  .nav-links .main-link a:hover {
+    color: var(--color-accent);
+    background: none;
+    padding-left: 14px;
+  }
+
+  .nav-links .main-link a:hover::after {
+    transform: scaleX(1);
+  }
+
+  .nav-links .main-link a.active {
+    color: var(--color-accent);
+  }
+
+  .nav-links .main-link a.active::after {
+    transform: scaleX(1);
+  }
+
+  /* Minor links — pill style */
+  .nav-links .minor-link a {
+    font-size: var(--fs-xs);
+    padding: 6px 14px;
+    color: rgba(255,255,255,0.75);
+    background: rgba(255,255,255,0.06);
+    border-radius: var(--radius-pill);
+    border: 1px solid rgba(255,255,255,0.12);
+    letter-spacing: 0.1em;
+    transition: background var(--transition), color var(--transition),
+                border-color var(--transition), transform var(--transition);
+  }
+
+  .nav-links .minor-link a:hover {
+    background: var(--color-accent2);
+    color: var(--color-white);
+    border-color: var(--color-accent2);
+    transform: translateY(-2px);
+  }
+
+  .nav-links .minor-link a.active {
+    background: var(--color-accent2);
+    color: var(--color-white);
+    border-color: var(--color-accent2);
+  }
+
+  .nav-divider {
+    width: 1px;
+    height: 24px;
+    background: rgba(255,255,255,0.2);
+    margin: 0 var(--space-sm);
+  }
+
+  /* Hero */
+  .hero {
+    min-height: 100vh;
+  }
+
+  .hero h1 {
+    font-size: var(--fs-4xl);
+  }
+
+  .hero-slogan {
+    font-size: var(--fs-xl);
+  }
+
+  .hero-cta-group {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  /* Page hero */
+  .page-hero {
+    height: 60vh;
+    padding-bottom: var(--space-2xl);
+  }
+
+  .page-hero-content {
+    padding: 0 var(--space-2xl);
+  }
+
+  .page-hero-content h1 {
+    font-size: var(--fs-4xl);
+  }
+
+  /* Food cards grid */
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Photo grid */
+  .photo-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .photo-grid-item:first-child {
+    grid-row: span 2;
+    aspect-ratio: auto;
+  }
+
+  /* About split */
+  .about-split {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-2xl);
+  }
+
+  /* Values grid */
+  .values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Team grid */
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Testimonials */
+  .testimonials-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Stats bar */
+  .stats-bar {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  /* Contact grid */
+  .contact-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Gallery */
+  .gallery-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .gallery-item:first-child {
+    grid-column: 1 / 3;
+    grid-row: span 2;
+    aspect-ratio: auto;
+  }
+
+  /* Form row */
+  .form-row {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* Mini hero text */
+  .mini-hero h1 {
+    font-size: var(--fs-4xl);
+  }
+
+  /* Section heading */
+  .section-head h2 {
+    font-size: var(--fs-3xl);
+  }
+
+  /* Footer */
+  .footer-grid {
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: var(--space-2xl);
+  }
+
+  .footer-bottom {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  /* Map iframe */
+  .map-wrap iframe {
+    height: 450px;
+  }
+}
+
+/* ── Desktop (1024px+) ───────────────────────────────────── */
+@media (min-width: 1024px) {
+
+  /* Fonts scale up */
+  .hero h1 {
+    font-size: 5rem;
+  }
+
+  .hero-slogan {
+    font-size: var(--fs-2xl);
+  }
+
+  /* Cards grid — 3 cols */
+  .cards-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* Team — 3 cols */
+  .team-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* Testimonials — 3 cols */
+  .testimonials-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* Values — 4 cols */
+  .values-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  /* Contact — 3 col grid */
+  .contact-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* Nav brand slightly bigger */
+  .nav-brand a {
+    font-size: var(--fs-xl);
+  }
+
+  /* Section heading */
+  .section-head h2 {
+    font-size: var(--fs-3xl);
+  }
+}
+
+/* ── Wide Desktop (1200px+) ──────────────────────────────── */
+@media (min-width: 1200px) {
+
+  .container {
+    max-width: 1240px;
+  }
+
+  /* Cards — 4 col for dinner/supper/lunch/breakfast */
+  .cards-grid.four-col {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .hero h1 {
+    font-size: 5.5rem;
+  }
+}

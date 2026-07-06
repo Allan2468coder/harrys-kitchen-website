@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Harry's Kitchen Supper Menu — Light, satisfying evening meals. Soups, sharing platters, and artisan wraps. Tesobar, Lira City, Uganda. 5 PM – 8 PM." />
+  <meta name="author" content="Harry's Kitchen, Tesobar, Lira City, Uganda" />
+  <title>Supper Menu — Harry's Kitchen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600;1,700&family=Raleway:wght@300;400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles/normalize.css" />
+  <link rel="stylesheet" href="./styles/small.css" />
+  <link rel="stylesheet" href="./styles/larger.css" />
+  <script src="./scripts/navigation.js" defer></script>
+  <script src="./scripts/date.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <nav class="nav-container" aria-label="Primary navigation">
+      <div class="nav-brand">
+        <a href="./index.html" aria-label="Harry's Kitchen — Home">Harry's Kitchen</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links" role="list">
+        <li class="main-link"><a href="./index.html">Home</a></li>
+        <li class="main-link"><a href="./about.html">About Us</a></li>
+        <li class="main-link"><a href="./contact.html">Contact</a></li>
+        <li class="nav-divider" role="separator" aria-hidden="true"></li>
+        <li class="minor-link"><a href="./breakfast.html">Breakfast</a></li>
+        <li class="minor-link"><a href="./lunch.html">Lunch</a></li>
+        <li class="minor-link"><a href="./supper.html">Supper</a></li>
+        <li class="minor-link"><a href="./dinner.html">Dinner</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <section class="page-hero" aria-label="Supper menu hero">
+      <img class="page-hero-img" src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=1400&q=80" alt="Light evening supper spread at Harry's Kitchen" loading="eager" />
+      <div class="page-hero-overlay" aria-hidden="true"></div>
+      <div class="page-hero-content container">
+        <span class="menu-label" aria-label="Serving time">5:00 PM – 8:00 PM</span>
+        <h1><em>Supper</em> Menu</h1>
+        <p>Light, relaxed, and utterly satisfying — the perfect twilight meal.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="supper-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Evening Essentials</span>
+          <h2 id="supper-heading">The Twilight Table</h2>
+          <div class="divider" aria-hidden="true"><span class="divider-icon">✦</span></div>
+          <p>Supper at Harry's Kitchen is the unhurried hour — light enough to leave room for dessert, rich enough to feel truly satisfied. Perfect for families and friends.</p>
+        </div>
+
+        <!-- Soups -->
+        <div class="menu-category-head">
+          <h2>🍲 Soups & Light Starters</h2>
+        </div>
+        <div class="cards-grid" role="list">
+
+          <article class="food-card" role="listitem">
+            <div class="food-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=600&q=80" alt="Butternut squash soup with cream swirl" loading="lazy" />
+              <span class="food-card-badge">Vegetarian</span>
+              <span class="food-card-price">UGX 12,000</span>
+            </div>
+            <div class="food-card-body">
+              <h3>Butternut Squash Velvet Soup</h3>
+              <p>Silky blended butternut squash with ginger, nutmeg, and a swirl of coconut cream. Served with crusty sourdough.</p>
+              <div class="food-card-meta">
+                <span>🕐 8 min</span>
+                <span>🔥 280 kcal</span>
+                <span>⭐ 4.8</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card" role="listitem">
+            <div class="food-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1548943487-a2e4e43b4853?w=600&q=80" alt="Lentil dal soup with herbs" loading="lazy" />
+              <span class="food-card-badge">Vegan</span>
+              <span class="food-card-price">UGX 11,000</span>
+            </div>
+            <div class="food-card-body">
+              <h3>Spiced Lentil Dal</h3>
+              <p>Red lentil dal simmered with cumin, coriander, turmeric, and tomato. Light, comforting, and satisfying with warm flatbread.</p>
+              <div class="food-card-meta">
+                <span>🕐 10 min</span>
+                <span>🔥 310 kcal</span>
+                <span>⭐ 4.7</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card" role="listitem">
+            <div class="food-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1563227812-0ea4c22e6cc8?w=600&q=80" alt="Creamy hummus with olive oil and pita bread" loading="lazy" />
+              <span class="food-card-badge">Sharing</span>
+              <span class="food-card-price">UGX 13,000</span>
+            </div>
+            <div class="food-card-body">
+              <h3>Charcoal-Roasted Hummus</h3>
+              <p>Housemade chickpea hummus roasted for a subtle smokiness, finished with extra-virgin olive oil, paprika, and warm pita strips.</p>
+              <div class="food-card-meta">
+                <span>🕐 5 min</span>
+                <span>🔥 350 kcal</span>
+                <span>⭐ 4.8</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Supper Mains -->
+        <div class="menu-category-head" style="margin-top: 3rem;">
+          <h2>🌙 Supper Mains</h2>
+        </div>
+        <div class="cards-grid" role="list">
+
+          <article class="food-card" role="listitem">
+            <div class="food-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1600335895229-6e75511892c8?w=600&q=80" alt="Grilled chicken wrap with salad" loading="lazy" />
+              <span class="food-card-badge">Light Bite</span>
+              <span class="food-card-price">UGX 17,000</span>
+            </div>
+            <div class="food-card-body">
+              <h3>Grilled Chicken Shawarma Wrap</h3>
+              <p>Marinated chicken strips, garlic yoghurt sauce, pickled cucumber, tomato, and fresh herbs — all wrapped in warm toasted flatbread.</p>
+              <div class="food-card-meta">
+                <span>🕐 12 min</span>
+                <span>🔥 490 kcal</span>
+                <span>⭐ 4.9</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card" role="listitem">
+            <div class="food-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=600&q=80" alt="Vegetable grain bowl with roasted chickpeas" loading="lazy" />
+              <span class="food-card-badge">Wholesome</span>
+              <span class="food-card-price">UGX 16,000</span>
+            </div>
+            <div class="food-card-body">
+              <h3>Harvest Grain Bowl</h3>
+              <p>Quinoa and brown rice base with roasted seasonal vegetables, chickpeas, avocado, and a tahini lemon dressing.</p>
+              <div class="food-card-meta">
+                <span>🕐 10 min</span>
+                <span>🔥 420 kcal</span>
+                <span>⭐ 4.7</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card" role="listitem">
+            <div class="food-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=600&q=80" alt="Baked fish with vegetables and herbs" loading="lazy" />
+              <span class="food-card-badge">Chef's Choice</span>
+              <span class="food-card-price">UGX 21,000</span>
+            </div>
+            <div class="food-card-body">
+              <h3>Herb-Baked Nile Perch</h3>
+              <p>Fillet of Lake Albert Nile perch baked in a herb-lemon crust, served with roasted vegetables and a light caper butter sauce.</p>
+              <div class="food-card-meta">
+                <span>🕐 18 min</span>
+                <span>🔥 380 kcal</span>
+                <span>⭐ 4.9</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card" role="listitem">
+            <div class="food-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=80" alt="Rice and vegetable platter with sauce" loading="lazy" />
+              <span class="food-card-badge">Comfort</span>
+              <span class="food-card-price">UGX 14,000</span>
+            </div>
+            <div class="food-card-body">
+              <h3>Ugandan Rice & Bean Stew</h3>
+              <p>Seasoned basmati rice with a slow-cooked kidney bean stew. Simple, nourishing, and deeply satisfying. A Ugandan staple elevated.</p>
+              <div class="food-card-meta">
+                <span>🕐 8 min</span>
+                <span>🔥 510 kcal</span>
+                <span>⭐ 4.8</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card" role="listitem">
+            <div class="food-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=600&q=80" alt="Margherita flatbread pizza" loading="lazy" />
+              <span class="food-card-badge">Kids Love It</span>
+              <span class="food-card-price">UGX 15,000</span>
+            </div>
+            <div class="food-card-body">
+              <h3>Stone-Baked Margherita Flatbread</h3>
+              <p>Thin-crust flatbread with San Marzano tomato sauce, fresh mozzarella, and basil — stone-baked until blistered and golden.</p>
+              <div class="food-card-meta">
+                <span>🕐 14 min</span>
+                <span>🔥 460 kcal</span>
+                <span>⭐ 4.6</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card" role="listitem">
+            <div class="food-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1574484284002-952d92456975?w=600&q=80" alt="Sweet potato and vegetable curry" loading="lazy" />
+              <span class="food-card-badge">Vegan</span>
+              <span class="food-card-price">UGX 16,000</span>
+            </div>
+            <div class="food-card-body">
+              <h3>Sweet Potato & Spinach Curry</h3>
+              <p>Tender sweet potato and fresh spinach in a fragrant coconut-tomato curry sauce. Served with steamed jasmine rice and chutney.</p>
+              <div class="food-card-meta">
+                <span>🕐 15 min</span>
+                <span>🔥 430 kcal</span>
+                <span>⭐ 4.7</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="highlight-banner" aria-label="Supper call to action">
+      <div class="container">
+        <h2>Supper for the Whole Family</h2>
+        <p>Our supper menu is designed for unhurried evenings — bring the family, bring friends. Our team makes every table special.</p>
+        <a href="./contact.html" class="btn btn-outline">Make a Reservation</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h2>Harry's Kitchen</h2>
+          <p><em>"Where every bite feels right."</em><br />Tesobar, Lira City, Uganda, Africa.</p>
+          <br />
+          <div class="social-links" aria-label="Social media links">
+            <a href="https://instagram.com" class="social-link instagram" aria-label="Follow us on Instagram" rel="noopener noreferrer" target="_blank">📸</a>
+            <a href="https://wa.me/256700000000" class="social-link whatsapp" aria-label="Message us on WhatsApp" rel="noopener noreferrer" target="_blank">💬</a>
+            <a href="https://facebook.com" class="social-link facebook" aria-label="Like us on Facebook" rel="noopener noreferrer" target="_blank">📘</a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links" role="list">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About Us</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+            <li><a href="./breakfast.html">Breakfast</a></li>
+            <li><a href="./lunch.html">Lunch</a></li>
+            <li><a href="./supper.html">Supper</a></li>
+            <li><a href="./dinner.html">Dinner</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h3 class="footer-heading">Contact</h3>
+          <p>📍 Tesobar, Lira City, Uganda</p>
+          <p>📞 +256 700 000 000</p>
+          <p>✉️ hello@harryskitchen.ug</p>
+          <p>⏰ Mon–Sun: 6 AM – 11 PM</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="currentyear"></span> Harry's Kitchen &nbsp;·&nbsp; Harry Okello &nbsp;·&nbsp; Lira City, Uganda</p>
+        <p id="lastModified"></p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">▲</button>
+</body>
+</html>

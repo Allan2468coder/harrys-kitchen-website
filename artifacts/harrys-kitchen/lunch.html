@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Harry's Kitchen Lunch Menu — Hearty mains, vibrant salads, and slow-cooked stews. Tesobar, Lira City, Uganda. Served 12 PM – 4 PM." />
+  <meta name="author" content="Harry's Kitchen, Tesobar, Lira City, Uganda" />
+  <title>Lunch Menu — Harry's Kitchen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600;1,700&family=Raleway:wght@300;400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles/normalize.css" />
+  <link rel="stylesheet" href="./styles/small.css" />
+  <link rel="stylesheet" href="./styles/larger.css" />
+  <script src="./scripts/navigation.js" defer></script>
+  <script src="./scripts/date.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <nav class="nav-container" aria-label="Primary navigation">
+      <div class="nav-brand">
+        <a href="./index.html" aria-label="Harry's Kitchen — Home">Harry's Kitchen</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links" role="list">
+        <li class="main-link"><a href="./index.html">Home</a></li>
+        <li class="main-link"><a href="./about.html">About Us</a></li>
+        <li class="main-link"><a href="./contact.html">Contact</a></li>
+        <li class="nav-divider" role="separator" aria-hidden="true"></li>
+        <li class="minor-link"><a href="./breakfast.html">Breakfast</a></li>
+        <li class="minor-link"><a href="./lunch.html">Lunch</a></li>
+        <li class="minor-link"><a href="./supper.html">Supper</a></li>
+        <li class="minor-link"><a href="./dinner.html">Dinner</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <section class="page-hero" aria-label="Lunch menu hero">
+      <img class="page-hero-img" src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=1400&q=80" alt="Vibrant fresh lunch spread" loading="eager" />
+      <div class="page-hero-overlay" aria-hidden="true"></div>
+      <div class="page-hero-content container">
+        <span class="menu-label" aria-label="Serving time">12:00 PM – 4:00 PM</span>
+        <h1><em>Lunch</em> Menu</h1>
+        <p>Midday mastery — fuel your afternoon with bold flavours.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="lunch-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Midday Classics</span>
+          <h2 id="lunch-heading">The Afternoon Table</h2>
+          <div class="divider" aria-hidden="true"><span class="divider-icon">✦</span></div>
+          <p>Our lunch menu celebrates the diversity of Uganda's rich culinary landscape — from forest greens to lake-fresh fish — all prepared with expert care.</p>
+        </div>
+
+        <!-- Salads & Starters -->
+        <div class="menu-category-head">
+          <h2>🥗 Salads & Starters</h2>
+        </div>
+        <div class="cards-grid" role="list">
+
+          <article class="food-card" role="listitem">
+            <div class="food-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&q=80" alt="Rainbow garden salad with avocado and tomatoes" loading="lazy" />
+              <span class="food-card-badge">Fresh & Vibrant</span>
+              <span class="food-card-price">UGX 12,000</span>
+            </div>
+            <div class="food-card-body">
+              <h3>Rainbow Garden Salad</h3>
+              <p>Heirloom tomatoes, cucumber, red onion, avocado, and watercress dressed in a zesty lemon-olive oil vinaigrette.</p>
+              <div class="food-card-meta">
+                <span>🕐 5 min</span>
+                <span>🔥 220 kcal</span>
+                <span>⭐ 4.7</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card" role="listitem">
+            <div class="food-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=600&q=80" alt="Creamy groundnut soup with garnish" loading="lazy" />
+              <span class="food-card-badge">Ugandan Classic</span>
+              <span class="food-card-price">UGX 14,000</span>
+            </div>
+            <div class="food-card-body">
+              <h3>Roasted Groundnut Soup</h3>
+              <p>Thick, warming groundnut broth with tomatoes, onion, and spices, served with a warm chapati on the side.</p>
+              <div class="food-card-meta">
+                <span>🕐 8 min</span>
+                <span>🔥 340 kcal</span>
+                <span>⭐ 4.9</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card" role="listitem">
+            <div class="food-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=600&q=80" alt="Fresh fruit and vegetable antipasti platter" loading="lazy" />
+              <span class="food-card-badge">Sharing</span>
+              <span class="food-card-price">UGX 18,000</span>
+            </div>
+            <div class="food-card-body">
+              <h3>Harvest Sharing Platter</h3>
+              <p>Roasted seasonal vegetables, hummus, olives, and toasted flatbreads. Perfect for sharing — or not.</p>
+              <div class="food-card-meta">
+                <span>🕐 10 min</span>
+                <span>🔥 390 kcal</span>
+                <span>⭐ 4.6</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Mains -->
+        <div class="menu-category-head" style="margin-top: 3rem;">
+          <h2>🍽 Hearty Mains</h2>
+        </div>
+        <div class="cards-grid" role="list">
+
+          <article class="food-card" role="listitem">
+            <div class="food-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=600&q=80" alt="Creamy pasta with vegetables and herbs" loading="lazy" />
+              <span class="food-card-badge">Bestseller</span>
+              <span class="food-card-price">UGX 20,000</span>
+            </div>
+            <div class="food-card-body">
+              <h3>Smoked Chicken Pasta</h3>
+              <p>Penne tossed with shredded smoked chicken, sun-dried tomatoes, baby spinach, and a garlic cream sauce.</p>
+              <div class="food-card-meta">
+                <span>🕐 18 min</span>
+                <span>🔥 620 kcal</span>
+                <span>⭐ 4.8</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card" role="listitem">
+            <div class="food-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=600&q=80" alt="Grilled tilapia with chips and salad" loading="lazy" />
+              <span class="food-card-badge">Local Fish</span>
+              <span class="food-card-price">UGX 25,000</span>
+            </div>
+            <div class="food-card-body">
+              <h3>Grilled Lake Victoria Tilapia</h3>
+              <p>Whole tilapia marinated in lemon-herb butter, grilled until crispy, served with seasoned chips and coleslaw.</p>
+              <div class="food-card-meta">
+                <span>🕐 22 min</span>
+                <span>🔥 510 kcal</span>
+                <span>⭐ 4.9</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card" role="listitem">
+            <div class="food-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1528736235302-52922df5c122?w=600&q=80" alt="Gourmet club sandwich with fries" loading="lazy" />
+              <span class="food-card-badge">Quick Bite</span>
+              <span class="food-card-price">UGX 16,000</span>
+            </div>
+            <div class="food-card-body">
+              <h3>The Harry's Club Sandwich</h3>
+              <p>Triple-decker with roasted chicken, crispy bacon, avocado, fresh tomato, lettuce, and garlic mayo on toasted sourdough.</p>
+              <div class="food-card-meta">
+                <span>🕐 14 min</span>
+                <span>🔥 680 kcal</span>
+                <span>⭐ 4.7</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card" role="listitem">
+            <div class="food-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1574484284002-952d92456975?w=600&q=80" alt="Matoke stew with groundnut sauce" loading="lazy" />
+              <span class="food-card-badge">Traditional</span>
+              <span class="food-card-price">UGX 15,000</span>
+            </div>
+            <div class="food-card-body">
+              <h3>Matoke in Groundnut Sauce</h3>
+              <p>Steamed green banana (matoke) cooked to silky perfection in a rich, aromatic groundnut and tomato sauce.</p>
+              <div class="food-card-meta">
+                <span>🕐 20 min</span>
+                <span>🔥 440 kcal</span>
+                <span>⭐ 4.8</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card" role="listitem">
+            <div class="food-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=600&q=80" alt="Ugandan beef and vegetable stew with rice" loading="lazy" />
+              <span class="food-card-badge">Slow-Cooked</span>
+              <span class="food-card-price">UGX 22,000</span>
+            </div>
+            <div class="food-card-body">
+              <h3>Slow-Cooked Beef Stew</h3>
+              <p>Tender local beef braised for three hours with root vegetables, spices, and a rich tomato-based gravy. Served with steamed rice.</p>
+              <div class="food-card-meta">
+                <span>🕐 8 min</span>
+                <span>🔥 590 kcal</span>
+                <span>⭐ 4.9</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="food-card" role="listitem">
+            <div class="food-card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=600&q=80" alt="Gourmet beef burger with lettuce and cheese" loading="lazy" />
+              <span class="food-card-badge">Crowd Pleaser</span>
+              <span class="food-card-price">UGX 19,000</span>
+            </div>
+            <div class="food-card-body">
+              <h3>Harry's Signature Burger</h3>
+              <p>Hand-pattied beef burger with caramelised onions, aged cheddar, gherkins, and house sauce in a brioche bun. Served with seasoned fries.</p>
+              <div class="food-card-meta">
+                <span>🕐 16 min</span>
+                <span>🔥 720 kcal</span>
+                <span>⭐ 4.8</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="highlight-banner" aria-label="Lunch reservation">
+      <div class="container">
+        <h2>Midday Reservations</h2>
+        <p>Our lunch tables are popular — especially the garden patio. Call ahead and we'll have your favourite spot ready.</p>
+        <a href="./contact.html" class="btn btn-outline">Reserve a Table</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h2>Harry's Kitchen</h2>
+          <p><em>"Where every bite feels right."</em><br />Tesobar, Lira City, Uganda, Africa.</p>
+          <br />
+          <div class="social-links" aria-label="Social media links">
+            <a href="https://instagram.com" class="social-link instagram" aria-label="Follow us on Instagram" rel="noopener noreferrer" target="_blank">📸</a>
+            <a href="https://wa.me/256700000000" class="social-link whatsapp" aria-label="Message us on WhatsApp" rel="noopener noreferrer" target="_blank">💬</a>
+            <a href="https://facebook.com" class="social-link facebook" aria-label="Like us on Facebook" rel="noopener noreferrer" target="_blank">📘</a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links" role="list">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About Us</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+            <li><a href="./breakfast.html">Breakfast</a></li>
+            <li><a href="./lunch.html">Lunch</a></li>
+            <li><a href="./supper.html">Supper</a></li>
+            <li><a href="./dinner.html">Dinner</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h3 class="footer-heading">Contact</h3>
+          <p>📍 Tesobar, Lira City, Uganda</p>
+          <p>📞 +256 700 000 000</p>
+          <p>✉️ hello@harryskitchen.ug</p>
+          <p>⏰ Mon–Sun: 6 AM – 11 PM</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="currentyear"></span> Harry's Kitchen &nbsp;·&nbsp; Harry Okello &nbsp;·&nbsp; Lira City, Uganda</p>
+        <p id="lastModified"></p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">▲</button>
+</body>
+</html>
